@@ -1,0 +1,28 @@
+# Secrets and local runtime state
+.env
+*.db
+*.sqlite
+*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+venv/
+.venv/
+
+# Logs and local outputs
+*.log
+output.log
+server.log
+bot.log
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
